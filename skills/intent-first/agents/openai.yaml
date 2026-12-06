@@ -1,0 +1,4 @@
+interface:
+  display_name: "先理解目的，再选择方法"
+  short_description: "理解真实需求，检查完整流程与关联影响，保留明确约束并完成必要的联动修改"
+  default_prompt: "请使用 $intent-first 理解我的实际目的，保留明确约束，检查关联影响并完成必要的联动修改，以完整使用流程验证结果。"

@@ -1,0 +1,14 @@
+{
+  "review_after_no_progress": 2,
+  "max_work_trials_per_route": 6,
+  "max_diagnostic_trials_per_route": 2,
+  "min_falsified_diagnostics_for_switch": 2,
+  "min_refutation_methods": 2,
+  "max_transient_retries": 1,
+  "max_candidate_probes": 2,
+  "max_switches": 1,
+  "min_work_trials_before_reswitch": 2,
+  "max_trials_total": 16,
+  "max_trial_seconds": 600,
+  "autonomous_max_level": 2
+}
